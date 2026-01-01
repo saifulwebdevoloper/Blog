@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <h1>MyBlog</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Blogs</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Blog Section -->
+  <section class="blog-container">
+
+    <!-- Blog 1 -->
+    <div class="blog-card">
+      <img src="img-html.jpg" alt="blog">
+      <h2>Learn Web Development</h2>
+      <p class="short-text">
+        Web development is one of the most in-demand skills in 2025...
+      </p>
+      <p class="full-text">
+        Web development is one of the most in-demand skills in 2025.
+        You can learn HTML, CSS, and JavaScript to build real websites
+        and start freelancing or get a job.
+      </p>
+      <button onclick="toggleText(this)">Read More</button>
+    </div>
+
+    <!-- Blog 2 -->
+    <div class="blog-card">
+      <img src="img-css.jpg" alt="blog">
+      <h2>Why Learn JavaScript?</h2>
+      <p class="short-text">
+        JavaScript makes your website interactive and dynamic...
+      </p>
+      <p class="full-text">
+        JavaScript allows you to create sliders, calculators,
+        forms, popups, and many advanced features in websites.
+      </p>
+      <button onclick="toggleText(this)">Read More</button>
+    </div>
+
+    <!-- Blog 3 -->
+    <div class="blog-card">
+      <img src="img-js.jpg" alt="blog">
+      <h2>Freelancing as a Beginner</h2>
+      <p class="short-text">
+        Freelancing is a great way to earn online as a student...
+      </p>
+      <p class="full-text">
+        You can start freelancing by creating a portfolio,
+        uploading projects, and applying for small jobs on Fiverr
+        or Upwork.
+      </p>
+      <button onclick="toggleText(this)">Read More</button>
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+  <!-- ULTRA PREMIUM BLOG FOOTER -->
+<footer class="blog-footer-ultra">
+
+  <div class="footer-top-line"></div>
+
+  <div class="footer-glass">
+
+    <div class="footer-brand">
+      <h2>My Blog</h2>
+      <p>Web development • Coding • Freelancing</p>
+    </div>
+
+    <form class="newsletter">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <div class="footer-social">
+      <a href="https://www.instagram.com/__classic_saiful__?igsh=MXA1ZHhrczI1Z3B5ZA=="><i class="fab fa-instagram"></i></a>
+      <a href="https://t.me/SM_WEB_DEV"><i class="fab fa-telegram"></i></a>
+      <a href="https://github.com/"><i class="fab fa-github"></i></a>
+      <a href="mondalsaiful2889@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+
+    <small>© <span id="year"></span> My Blog. All rights reserved.</small>
+
+  </div>
+
+  <button class="scroll-top" onclick="scrollToTop()">↑</button>
+</footer>
+</body>
+</html>
